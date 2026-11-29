@@ -19,7 +19,7 @@ acquire functional competence.
 
 - Molecular mechanisms of synaptic transmission
 - Human synapse development and maturation
-- Neuron–astrocyte–microglia interactions
+- Neuron-astrocyte-microglia interactions
 - Autism-associated synaptic dysfunction
 - Computational electrophysiology
 ## Selected Publications
