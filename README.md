@@ -11,9 +11,12 @@ that govern functional synapse development in human neurons,
 with a particular interest in neurodevelopmental disorders.
 
 My research integrates molecular neuroscience,
-human stem cell-derived models, quantitative electrophysiology,
-and computational approaches to understand how synapses
-acquire functional competence.
+human stem cell-derived models, genetic perturbation,
+quantitative electrophysiology, and computational approaches
+to understand how synapses acquire functional competence.
+
+I also develop computational tools and explore AI-assisted
+approaches for functional phenotyping and biological discovery.
 
 ## Research Interests
 
@@ -22,6 +25,7 @@ acquire functional competence.
 - Neuron-astrocyte-microglia interactions
 - Autism-associated synaptic dysfunction
 - Computational electrophysiology
+- AI-assisted functional phenotyping and biological discovery
 ## Selected Publications
 
 1. **Jinzhao Wang**, Thomas C. Südhof, and Marius Wernig.
