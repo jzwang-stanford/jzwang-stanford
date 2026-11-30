@@ -1,4 +1,4 @@
-# Jinzhao Wang, Ph.D.
+# Jinzhao Wang (王今朝)
 
 ### Decoding Functional Human Synapses
 
